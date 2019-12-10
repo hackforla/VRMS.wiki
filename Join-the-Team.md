@@ -7,11 +7,15 @@ Welcome to the VRMS development team! This guide will help get you up to speed o
 
 ### Who are you?
 
-Click the link that applies to you to find a sequence of immediate action steps:
+See below to find a sequence of immediate action steps:
 
-[Web Developer](https://github.com/hackforla/website/wiki/Web-Developer)
+**Web Developer**
+1. Join the [project Slack channel](https://hackforla.slack.com/archives/CRGH5HM0Q)
+2. Post on slack channel requesting access to the project Google folder.
+3. Add yourself to the [Team Roster](https://docs.google.com/spreadsheets/d/1sMIPMDy7j6zDQ2-jF0xX2x-W-tEY8IcUiikmii7tVa0/edit?usp=drive_web&ouid=111048790324020376920)
+4. Read the [Project Introduction](https://github.com/hackforla/VRMS/wiki/Introduction)
 
-[UI/UX Designer](https://github.com/hackforla/website/wiki/UI-UX-Designer)
+**UI/UX Designer**
 
 ***
 
