@@ -11,8 +11,8 @@ This app is being developed as Full Stack. React on the front end, Node for the 
 
 #### Back End
 * Node
- - Express
- - Mongoose
+* Express
+* Mongoose
 
 #### Database
 * MongoDB
