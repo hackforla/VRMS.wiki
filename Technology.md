@@ -17,6 +17,9 @@ This app is being developed as Full Stack. React on the front end, Node for the 
 #### Database
 * MongoDB
 
+#### Testing
+* Mocha/Chai
+
 #### Deployment
 * Docker
 * Heroku
