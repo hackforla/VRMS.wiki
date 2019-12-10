@@ -4,9 +4,9 @@ This app is being developed as Full Stack. React on the front end, Node for the 
 
 #### Front End
 * React
-** Router
-** Hooks
-** Context
+* Router
+* Hooks
+* Context
 * Sass
 
 #### Back End
