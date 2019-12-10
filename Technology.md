@@ -1,4 +1,6 @@
-This app is being developed as Full Stack. React on the front end, Node for the backend and server, and MongoDb holding the data. Docker is used to containerize the app for ease of development.
+This app is being developed as Full Stack: React on the front end, Node for the backend and server, and MongoDb holding the data. Hosting is currently on Heroku to provide a simple pipeline and deployment process. The internal api is served on the same domain.
+
+The technologies were selected with a few things in mind: 1) To be beginner friendly, yet be using relevant industry standards, 2) To provide a framework and platform for all other brigades to use as a service, 3) To ease the development process through containerization. 
 
 ***
 
@@ -21,6 +23,7 @@ This app is being developed as Full Stack. React on the front end, Node for the 
 
 #### Testing
 * Mocha/Chai
+* React Testing Library
 
 #### Deployment
 * Docker
