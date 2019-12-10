@@ -1,6 +1,6 @@
 ### December 2019 Agendas
-** Recruit team members **
-** Develop an MVP **
+** Recruit team members
+Develop an MVP **
 
 > #### 12/09/19
 > * New PM Rachel W.
