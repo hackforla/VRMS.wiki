@@ -1,4 +1,4 @@
-Welcome to the VRMS-prototype wiki!
+Welcome to the VRMS wiki!
 
 ## Project Definition
 VRMS is a tool used for the engagement, support, and retention of a network of volunteers
@@ -7,9 +7,9 @@ VRMS is a tool used for the engagement, support, and retention of a network of v
 * Support attendees throughout their journey with HackforLA
 
 ## [Introduction](https://github.com/hackforla/VRMS/wiki/Introduction)
+## [Join the Team](https://github.com/hackforla/VRMS/wiki/Team)
 ## [Requirements](https://github.com/hackforla/VRMS/wiki/Requirements)
 ## [Resources](https://github.com/hackforla/VRMS/wiki/Resources)
-## [Join the Team](https://github.com/hackforla/VRMS/wiki/Team)
-## [Agendas](https://github.com/hackforla/VRMS/wiki/Agendas)
 ## [Technology](https://github.com/hackforla/VRMS/wiki/Technology)
+## [Agendas](https://github.com/hackforla/VRMS/wiki/Agendas)
 ## [Deliverables](https://github.com/hackforla/VRMS/wiki/Deliverables)
