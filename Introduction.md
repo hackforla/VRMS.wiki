@@ -10,5 +10,13 @@ The primary function of the VRMS is to provide a check-in system for Hack Nights
   - Name
   - Email
 * Attendance and retention data
-* Track progress
+* Attendee volunteer "career" and progress
 * Valuable feedback on the organization
+
+### What is the stack?
+* React
+* Node
+* MongoDB
+* Sass
+* Docker
+* Heroku
