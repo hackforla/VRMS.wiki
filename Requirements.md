@@ -25,3 +25,6 @@ Features
 - Incentivize check in process
 - Progression
 - Newsletter (Curated content)
+
+***
+[Back to Home](https://github.com/hackforla/VRMS/wiki/Home)
