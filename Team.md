@@ -4,16 +4,6 @@ Welcome to the VRMS development team! This guide will help get you up to speed o
 
 ***
 
-### Let's go!
-If you have not read the [Guide for New Volunteers](https://github.com/hackforla/getting-started), start there.  
-1. Join the [#hfla-site](https://hackforla.slack.com/archives/C4UM52W93) slack channel and introduce yourself.
-2. Add yourself to the [Team Roster](insert link here). 
-3. Let the PM know that you have added your info.
-4. Read [Introduction to the Project](https://github.com/hackforla/VRMS/wiki/Introduction).
-5. Review [INSERT SLIDE DECK or VIDEO THAT SHOWS HOW WE USE THE PROJECT BOARDS IN GITHUB TO MANAGE WORKFLOW].
-
-***
-
 
 ### Who are you?
 
