@@ -23,14 +23,6 @@ Click the link that applies to you to find a sequence of immediate action steps:
 
 [UI/UX Designer](https://github.com/hackforla/website/wiki/UI-UX-Designer)
 
-[Data Scientist](https://github.com/hackforla/website/wiki/Data-Scientist)
-
-[Copywriter](https://github.com/hackforla/website/wiki/Copywriter)
-
-[Project Manager](https://github.com/hackforla/website/wiki/Project-Manager)
-
-[Other Volunteer](https://github.com/hackforla/website/wiki/Other-Volunteer)
-
 ***
 
 ### Accessibility standards
