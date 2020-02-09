@@ -11,7 +11,7 @@ Features
 
 ### Success Metrics
 * Attendance and retention data
-* Volunteer "career" and progress
+* Volunteer Civic issue area of interest, "career" and progress
 * Valuable feedback on the organization
 
 ***
