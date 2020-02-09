@@ -11,8 +11,9 @@ Features
 ***
 
 ### Success Metrics
-* Attendance and retention data
+* Attendance and retention data capture
 * Volunteer Civic issue area of interest, "career" and progress
+* Ability to show by hack night site attendance over time
 * Valuable feedback on the organization
 
 ***
