@@ -6,6 +6,7 @@ Features
 * Email address field
 * Question prompt on check in
 * Admins can view events and RSVP/Check-in lists
+* One management report
 
 ***
 
