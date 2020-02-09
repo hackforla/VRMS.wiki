@@ -5,7 +5,7 @@ Features
 * Check-in system
 * Email address field
 * Question prompt on check in
-* Admins can view events and RSVP/Check-in lists
+* Admins can view events, open and close check-in function, and RSVP/Check-in lists
 * One management report
 
 ***
