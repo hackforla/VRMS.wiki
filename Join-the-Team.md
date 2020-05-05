@@ -12,8 +12,9 @@ See below to find a sequence of immediate action steps:
 2. Post on slack channel requesting access to the project Google folder.
 3. Add yourself to the [Team Roster](https://docs.google.com/spreadsheets/d/1sMIPMDy7j6zDQ2-jF0xX2x-W-tEY8IcUiikmii7tVa0/edit?usp=drive_web&ouid=111048790324020376920)
 4. Read the [Project Introduction](https://github.com/hackforla/VRMS/wiki/Introduction)
-6. Go to the [Development Board](https://github.com/hackforla/VRMS/projects/2) and select an issue to assign to yourself
-7. Memorize the README.md (just kidding). Use it to get up to speed on the codebase and workflow.
+5. Go to the [Development Board](https://github.com/hackforla/VRMS/projects/2) and select an issue to assign to yourself
+6. Memorize the README.md (just kidding). Use it to get up to speed on the codebase and workflow.
+7. Check out the [VRMS Data Model Diagram](https://docs.google.com/drawings/d/1-y4xhfKoM0Ic5v7YhdPMAknxkq_VONIq7uBnTF6nwYM/edit) to understand our data structure.
 
 ***
 
