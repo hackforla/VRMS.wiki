@@ -14,7 +14,7 @@ See below to find a sequence of immediate action steps:
 4. Read the [Project Introduction](https://github.com/hackforla/VRMS/wiki/Introduction)
 5. Go to the [Development Board](https://github.com/hackforla/VRMS/projects/2) and select an issue to assign to yourself
 6. Memorize the README.md (just kidding). Use it to get up to speed on the codebase and workflow.
-7. Check out the [VRMS Data Model Diagram](https://docs.google.com/drawings/d/1-y4xhfKoM0Ic5v7YhdPMAknxkq_VONIq7uBnTF6nwYM/edit) to understand our data structure.
+7. Check out the [VRMS Data Model Diagram](https://drive.google.com/file/d/1sSqbKyEHE9g5zn_rJ6ONUCW2TPVkTYKf/view?usp=sharing) to understand our data structure.
 
 ***
 
