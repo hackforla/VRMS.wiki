@@ -11,6 +11,7 @@ VRMS is a tool used for the engagement, support, and retention of a network of v
 ## [Introduction](https://github.com/hackforla/VRMS/wiki/Introduction)
 ## [Join the Team](https://github.com/hackforla/VRMS/wiki/Join-the-Team)
 ## [Requirements](https://github.com/hackforla/VRMS/wiki/Requirements)
+## [Guidelines](https://github.com/hackforla/VRMS/wiki/Guidelines)
 ## [Resources](https://github.com/hackforla/VRMS/wiki/Resources)
 ## [Technology](https://github.com/hackforla/VRMS/wiki/Technology)
 ## [Agendas](https://github.com/hackforla/VRMS/wiki/Agendas)
