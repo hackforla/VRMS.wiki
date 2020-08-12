@@ -17,7 +17,7 @@ Sass is a stylesheet language that’s compiled to CSS. It allows you to use var
 
 Inside the `client` directory, you can find two `sass` folders
 
-![Sass directory](https://monosnap.com/file/ULODQ2RypKobLe9dVQ7YwxnPrDqJBm)
+![sass directories](https://user-images.githubusercontent.com/11681030/90079542-11930980-dcbd-11ea-8b73-abfbe2b7e2f6.jpg)
 
 The `sass` folder contains `.scss` files regarding the current UI.
 
