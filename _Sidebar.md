@@ -2,7 +2,7 @@
 #### [Introduction](https://github.com/hackforla/VRMS/wiki/Introduction)
 #### [Join the Team](https://github.com/hackforla/VRMS/wiki/Join-the-Team)
 #### [Requirements](https://github.com/hackforla/VRMS/wiki/Requirements)
-#### [Guidelines](https://github.com/hackforla/VRMS/wiki/Guidelines)
+#### [Development Guidelines](https://github.com/hackforla/VRMS/wiki/Development-Guidelines)
 #### [Resources](https://github.com/hackforla/VRMS/wiki/Resources)
 #### [Technology](https://github.com/hackforla/VRMS/wiki/Technology)
 #### [Agendas](https://github.com/hackforla/VRMS/wiki/Agendas)
