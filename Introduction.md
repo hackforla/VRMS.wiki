@@ -5,7 +5,7 @@ VRMS (Volunteer Relationship Management System) is a browser-based software tool
 
 ### Who will use it? 
 
-* Organizers will be able to see detailed information about their events and attendees
+* Organizers will be able to see and manage detailed information about their events and attendees
 * Volunteers will check-in and answer simple questions related to their professional experience and desired role 
 * Fundraisers will be provided with detailed KPI's to present to potential donors
 
