@@ -1,4 +1,4 @@
-Welcome to the VRMS development team! This guide will help get you up to speed on what you need to know to get started as a project team member.  
+Welcome to the VRMS product development team! This guide will help get you up to speed on what you need to know to get started as a project team member.  
 
 ***
 
