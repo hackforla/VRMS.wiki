@@ -9,5 +9,6 @@ Goal is to create a consistent structure and guidelines for everyone to follow s
 ## VRMS Component Structure Guidelines
 
 All VRMS Frontend components can be located in the client/src file. 
+https://github.com/hackforla/VRMS/commit/6ed81ba2771b34baac1902085c020129dc2bc50f#diff-c69a9e7ed97bd88dca83e8ad516b00ae
 
-Child component folders will go into parent component folders for now.
+Child component folders will go into parent component folders for now.![](https://github.com/hackforla/VRMS/commit/6ed81ba2771b34baac1902085c020129dc2bc50f#diff-c69a9e7ed97bd88dca83e8ad516b00ae)
