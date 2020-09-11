@@ -8,8 +8,14 @@ Goal is to create a consistent structure and guidelines for everyone to follow s
 
 ## VRMS Component Structure Guidelines
 
-All VRMS Frontend components can be located in the client/src file. 
+All VRMS Frontend assets can be located in the `client/src` file. 
 
+![](https://raw.githubusercontent.com/Jonathanko52/VRMS/master/Current.png)
+
+Full pages are to be placed into appropriately named folders. Previously, the  Administrator Dashboard could be directly under. `client/src`
+
+![](https://raw.githubusercontent.com/Jonathanko52/VRMS/master/Before.png)
+
+
+![](https://raw.githubusercontent.com/Jonathanko52/VRMS/master/After.png)
 Child component folders will go into parent component folders for now.
-
-![](https://github.com/hackforla/VRMS/commit/6ed81ba2771b34baac1902085c020129dc2bc50f#diff-c69a9e7ed97bd88dca83e8ad516b00ae)
