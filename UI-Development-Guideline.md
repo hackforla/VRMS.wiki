@@ -13,28 +13,21 @@ Sass is a stylesheet language that’s compiled to CSS. It allows you to use var
 
 [Sass basics](https://sass-lang.com/guide)
 
-## Sass directories
+## Sass directory
 
-Inside the `client` directory, you can find two `sass` folders:
+Inside the `client-mvp-04` directory, you can find `sass` folder:
 
-![sass directories](https://user-images.githubusercontent.com/11681030/90079542-11930980-dcbd-11ea-8b73-abfbe2b7e2f6.jpg)
+![sass-1](https://user-images.githubusercontent.com/11681030/95947103-c374b200-0da2-11eb-8f54-949a8632846f.png)
 
-The `sass` folder contains `.scss` files regarding the current UI.
+The `sass` folder contains `.scss` files regarding the MVP UI.
 
-The `sass-new-folder` contains `.scss` files regarding new UI. This guideline covers just new UI. 
-
-When creating new styles for a specific page or component inside the `sass-new-ui` folder, old styles need to be removed from the `sass` folder. 
-When the `sass` folder will be empty we'll remove it and rename the `sass-new-ui` folder to `sass`.
-
-![scss files inside sass _c](https://user-images.githubusercontent.com/11681030/90302601-1510c700-de5c-11ea-81fe-8920bfecd710.png)
-
-## Structure of `sass-new-ui` directory
+## Structure of `sass` directory
 
 ![sass-new-ui structure](https://user-images.githubusercontent.com/11681030/90302603-17732100-de5c-11ea-8618-be683fb8af23.png)
 
 Open folders inside `sass-new-ui` directory:
 
-![folders inside sass-new-ui](https://user-images.githubusercontent.com/11681030/90302604-18a44e00-de5c-11ea-8881-a2421df254a1.png)
+![sass](https://user-images.githubusercontent.com/11681030/95946186-e4d49e80-0da0-11eb-8e8b-7cfaa16579ab.png)
 
 #### `_main.scss`
 Individual sass files are imported to the _main.scss file, which is imported to the 'App.scss'. Styles are processed into a single stylesheet that defines all the styles used in the app.
