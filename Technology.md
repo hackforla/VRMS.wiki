@@ -29,7 +29,7 @@ The technologies were selected with a few things in mind: 1) To be beginner frie
 * Docker
 * Heroku
 
-#### API's
+#### APIs
 * Meetup
 * LinkedIn
 * Github
