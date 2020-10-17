@@ -1,21 +1,19 @@
 ### Why VRMS?
-VRMS (Volunteer Relationship Management System) is a browser-based software tool created by Hack for LA (HfLA) to offer curated management of project and volunteer experiences. VRMS is being built to further the organization’s goals of creating pro-social software and developing the tech sector workforce, doing so by collecting and using relevant data to automate repetitive tasks, match volunteers with projects, and surface insights to improve organizational effectiveness.
+VRMS (Volunteer Relationship Management System) is a browser-based software tool created by Hack for LA (HfLA) to offer curated management and matching of project and volunteer experiences. VRMS will further volunteer software development organizations' goals of creating pro-social software and developing the tech sector workforce, doing so by collecting and using relevant data to automate repetitive tasks, enable self-service profile management, match volunteers with projects, increase professional development opportunities, and surface insights to improve organizational effectiveness.
 
 ***
 
 ### Who will use it? 
 
-* Organizers will be able to see and manage detailed information about their events and attendees
-* Volunteers will check-in and answer simple questions related to their professional experience and desired role 
-* Fundraisers will be provided with detailed KPI's to present to potential donors
+* Organizers will be able to see and manage detailed information about their projects, communities, events, and attendees.
+* Volunteers will be able to find and engage with projects and mentors, and manage data to enhance the quality of their match with projects and learning/development opportunities.
+* Administrators and fundraisers will be able to view KPIs and insights to share with project leads and potential donors.
 
 ***
 
 ### What datasets does it create?
 
-* Attendance and retention data
-* Volunteer profiling, tracking their "career" (progress/activity)
-* Valuable feedback on the organization
+* Project, user, and event data to support matching, attendance tacking, and retention insights
 
 ***
 
