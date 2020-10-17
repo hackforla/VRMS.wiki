@@ -11,12 +11,6 @@ VRMS (Volunteer Relationship Management System) is a browser-based software tool
 
 ***
 
-### What datasets does it create?
-
-* Project, user, and event data to support matching, attendance tacking, and retention insights
-
-***
-
 ### What is the stack?
 * React
 * Node
@@ -31,7 +25,12 @@ VRMS (Volunteer Relationship Management System) is a browser-based software tool
 * **v0.4 (development):** MVP release adding Magic link login, user onboarding automation, API endpoints for some project data, user profiles, admin reports downloadable as CSV, and data model expansion 
 * **v0.5:** Self-service meeting time and project profile management, additional API endpoints for project data
 * **v0.6-v1.0**: Third party identity sign-in, enhanced onboarding automations, events calendar system, user notification system, enhanced admin reporting, responsive dashboard with additional data on large displays
+
 ***
+
+### What datasets does it create?
+
+Project, user, and event, and attendance data to support matching, attendance tacking, and retention insights
 
 [Back to Home](https://github.com/hackforla/VRMS/wiki/Home)
 
