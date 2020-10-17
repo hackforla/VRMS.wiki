@@ -11,7 +11,6 @@ VRMS is a browser-based software tool used for the engagement, support, and rete
 
 ## [Introduction](https://github.com/hackforla/VRMS/wiki/Introduction)
 ## [Join the Team](https://github.com/hackforla/VRMS/wiki/Join-the-Team)
-## [Requirements](https://github.com/hackforla/VRMS/wiki/Requirements)
 ## [Development Guidelines](https://github.com/hackforla/VRMS/wiki/Development-Guidelines)
 ## [Resources](https://github.com/hackforla/VRMS/wiki/Resources)
 ## [Technology](https://github.com/hackforla/VRMS/wiki/Technology)
