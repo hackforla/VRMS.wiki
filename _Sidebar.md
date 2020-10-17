@@ -4,5 +4,4 @@
 #### [Development Guidelines](https://github.com/hackforla/VRMS/wiki/Development-Guidelines)
 #### [Resources](https://github.com/hackforla/VRMS/wiki/Resources)
 #### [Technology](https://github.com/hackforla/VRMS/wiki/Technology)
-#### [Agendas](https://github.com/hackforla/VRMS/wiki/Agendas)
 #### [Deliverables](https://github.com/hackforla/VRMS/wiki/Deliverables)
