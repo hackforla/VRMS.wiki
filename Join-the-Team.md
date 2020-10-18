@@ -35,7 +35,7 @@ Once you've onboarded, review the following documents in order to understand the
 4. [Product Requirements](https://docs.google.com/document/d/16VvC0fbaXsvEQkQaVSj8dG3wFEHgErbjJ6H3akSUoVM/edit?usp=sharing): Review the specific functionality being developed in the current release.
 5. _Database Schema_: Review the types of and relationships among data referenced in the product requirements (updated schema ETA November 1)
 
-You're all set!
+Good to go!
 ***
 ### Accessibility standards
 
