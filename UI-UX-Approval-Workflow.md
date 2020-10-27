@@ -1,0 +1,7 @@
+The VRMS UI/UX design workflow is based out of Figma.
+1. Product Managers specify requirements for release plan in **Product Requirements Document** (PRD) and develop wireframes in Figma page labeled **Wireframes**.
+2. UI/UX designers revise style guide at most 1x per release (e.g., v0.4, v0.5) and maintain **WIP Style Guide** of updates in Figma.
+3. UI/UX designers develop designs in Figma page labeled **WIP** ("work in progress"). Feedback and discussion conducted primarily via Figma's comment feature.
+4. Product Managers approve screens that meet acceptance criteria by copying to a Figma page labeled **Approved**, and commenting "approved" on each screen moved to the approved page to notify UI/UX designers of approval. Product Managers run complex/complicated design features by Engineering Lead prior to approving.
+5. UI/UX designers polish approved designs to adhere to appropriate Style Guide and then copy screens to Figma page labeled **Final**, and notify Product Managers via Slack that designs are finalized. Designer should link to the Figma screens in message.
+6. When appropriate, Product Managers update design links in PRD and post update to Slack channel #vrms-ui in the following format: _"**@TechnicalLead** designs for all PRD features **3.07, 3.08, 3.09, 3.10, 3.11, 3.14, and 3.15** are finalized and ready for dev. PRD links have been updated."_ PM should link to the feature documentation in PRD.
