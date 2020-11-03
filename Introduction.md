@@ -22,9 +22,12 @@ VRMS (Volunteer Relationship Management System) is a browser-based software tool
 
 ### What does the product roadmap look like?
 * **v0.3 (production):** Alpha release proving concept of event check-ins based off database of users, projects, and events
-* **v0.4 (development):** MVP release adding Magic link login, user onboarding automation, API endpoints for some project data, user profiles, admin reports downloadable as CSV, and data model expansion 
-* **v0.5:** Self-service meeting time and project profile management, additional API endpoints for project data
-* **v0.6-v1.0**: Third party identity sign-in, enhanced onboarding automations, events calendar system, user notification system, enhanced admin reporting, responsive dashboard with additional data on large displays
+* **v0.4 (development):** MVP release adding Magic link login, user onboarding automation, API endpoints for some project data, admin reports downloadable as CSV, and data model expansion 
+* **v0.5:** Self-service meeting time and project profile management, user profile management, and additional API endpoints
+* **v0.6:** Self-service one-off event scheduling, event calendars, and additional API endpoints
+* ...
+
+**v1.0 will include all features to accommodate a single organization, the prerequisites to pursuing multitenancy: automations for project access control, user notification system, third party identity sign-in, enhanced admin reporting, and an enhanced responsive UI that displays additional data on large screens. The roadmap to v2.0 will expand VRMS to support multiple volunteer organizations.
 
 ***
 
