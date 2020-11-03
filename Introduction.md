@@ -26,7 +26,7 @@ VRMS (Volunteer Relationship Management System) is a browser-based software tool
 * **v0.5:** Self-service meeting time and project profile management, user profile management, and additional API endpoints
 * **v0.6:** Self-service one-off event scheduling, event calendars, and additional API endpoints
 
-v1.0 will include all features to accommodate a single organization, the prerequisites to pursuing multitenancy: automations for project access control, user notification system, third party identity sign-in, enhanced admin reporting, and an enhanced responsive UI that displays additional data on large screens.
+v1.0 will include all other features to accommodate a single organization, the prerequisites to pursuing multitenancy: automations for project access control, user notification system, third party identity sign-in, enhanced admin reporting, and an enhanced responsive UI that displays additional data on large screens.
 
 The roadmap from v1.0 to v2.0 will expand VRMS to support multiple volunteer organizations.
 
