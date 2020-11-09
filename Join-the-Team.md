@@ -29,7 +29,7 @@ See below to find a sequence of immediate action steps:
 ### Getting fully up to speed
 Once you've onboarded, review the following documents in order to understand the purpose, objectives, features, and architecture of VRMS. No matter your role they'll all be useful, but you can review them with varying degrees of depth depending on the expected focus of your contributions.
 1. [Product One Sheet](https://docs.google.com/document/d/1lsRUAAMs1b60LOqQb9H6c4Ky9AbQ7QN4FB1XNErKxEs/edit?usp=sharing): Get a quick sense of the overall product.
-2. _Interactive Mockup_: Familiarize yourself with functionality and UI/UX of the upcoming release. (updated mockup ETA November 1)
+2. [Interactive Mockup](https://www.figma.com/proto/9c6pxjImN8MjHAZLH7zxYm/VRMS-Mocks?node-id=26204%3A0&viewport=617%2C535%2C0.06256388127803802&scaling=min-zoom): Familiarize yourself with functionality and UI/UX of the upcoming release.
 2. [Strategy & Vision](https://docs.google.com/presentation/d/1DLljKCoaoI2JSZUxL6oIOhBBXbSF30uW0EOgtYNSRrs/edit?usp=sharing): Learn why VRMS should exist and what it is built to accomplish.
 3. [Roadmap & Release Plan](https://docs.google.com/document/d/1BlhtbYBbSBlwSKNFupqUwdtKiUluCErIt0Mr4vNzxlA/edit?usp=sharing): Learn what functionality will be developed in the current and upcoming versions.
 4. [Product Requirements](https://docs.google.com/document/d/16VvC0fbaXsvEQkQaVSj8dG3wFEHgErbjJ6H3akSUoVM/edit?usp=sharing): Review the specific functionality being developed in the current release.
