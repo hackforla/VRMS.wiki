@@ -33,7 +33,7 @@ Once you've onboarded, review the following documents in order to understand the
 2. [Strategy & Vision](https://docs.google.com/presentation/d/1DLljKCoaoI2JSZUxL6oIOhBBXbSF30uW0EOgtYNSRrs/edit?usp=sharing): Learn why VRMS should exist and what it is built to accomplish.
 3. [Roadmap & Release Plan](https://docs.google.com/document/d/1BlhtbYBbSBlwSKNFupqUwdtKiUluCErIt0Mr4vNzxlA/edit?usp=sharing): Learn what functionality will be developed in the current and upcoming versions.
 4. [Product Requirements](https://docs.google.com/document/d/16VvC0fbaXsvEQkQaVSj8dG3wFEHgErbjJ6H3akSUoVM/edit?usp=sharing): Review the specific functionality being developed in the current release.
-5. _Database Schema_: Review the types of and relationships among data referenced in the product requirements (updated schema ETA November 1)
+5. [Database Schema](https://drive.google.com/file/d/1J_RhnJbBLkNmIR9pCwu6FWzXbUyMMmKr/view?usp=sharing): Review the types of and relationships among data referenced in the product requirements
 
 Good to go!
 ***
