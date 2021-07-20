@@ -1,3 +1,6 @@
+# Summary
+Alex noted that we have a history of losing communication histories due to free Slack tier not retaining data.  He suggested I copy over our progress to this document as an artifact.
+
 ## Wednesday 06/30/2021
 Akib connected with Sophia Alice to help us get v0.3 hosted on AWS
 
