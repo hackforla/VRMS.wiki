@@ -29,3 +29,26 @@ Happy to work with you and the other ops team members to answer questions and wo
 ## Monday 07/19/2021
 Jason got Darren's contact information from Bonnie.
 Jason reached out to Darren outside of Slack.
+
+## Wednesday 07/21/2021
+Got in touch with Darren in a special meeting arranged by Bonnie.
+Darren reviewed the v0.3 setup and provided guidance on a number of required changes.
+
+- Health check pages for backend/frontend
+- revised Docker files
+- moved MailHog settings to .ENV variables
+
+Jason created a subsequent PR to address all changes
+
+## Thursday 8/12/2021
+Darren and Bonnie joined the VRMS team's meeting.
+Darren worked late to get us to limping with a hosted version v0.3 on [dev.vrms.io](https://dev.vrms.io).
+
+> Open Issue: the front-end docker image does not retain the environment variable for the CUSTOM_REQUEST_HEADER.  Possible options for resolution:
+> - Replace nginx docker image with a nodejs image
+> - Find alternate nginx docker image that supports passing environment variables into worker processes
+
+Darren created a new branch and PR in the HackforLA/VRMS github: https://github.com/hackforla/VRMS/pull/669
+
+He showed us how to trigger a deployment once we have corrected the client docker image.
+Bonnie added the necessary secrets to allow us to run the CI/CD workflow.
