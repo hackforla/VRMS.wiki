@@ -16,13 +16,14 @@ VRMS (Volunteer Relationship Management System) is a browser-based software tool
 * Node
 * MongoDB
 * Docker
-* Heroku
+* Heroku (Current prod backend)
+* AWS ECS (Current dev backend and prod backend on next release)
 
 ***
 
 ### What does the product roadmap look like?
-* **v0.3 (production):** Alpha release proving concept of event check-ins based off database of users, projects, and events
-* **v0.4 (development):** MVP release adding Magic link login, user onboarding automation, API endpoints for some project data, admin reports downloadable as CSV, and data model expansion 
+* **v0.3 (production):** Alpha release proving concept of event check-ins based off database of users, projects, and events, including Magic link login.
+* **v0.4 (development):** MVP release adding Cognito login, user onboarding automation, API endpoints for some project data, admin reports downloadable as CSV, and data model expansion 
 * **v0.5:** Self-service meeting time and project profile management, user profile management, and additional API endpoints
 * **v0.6:** Self-service one-off event scheduling, event calendars, and additional API endpoints
 
@@ -34,7 +35,7 @@ The roadmap from v1.0 to v2.0 will expand VRMS to support multiple volunteer org
 
 ### What datasets does it create?
 
-Project, user, and event, and attendance data to support matching, attendance tacking, and retention insights
+Project, user, and event, and attendance data to support matching, attendance tracking, and retention insights
 
 [Back to Home](https://github.com/hackforla/VRMS/wiki/Home)
 
