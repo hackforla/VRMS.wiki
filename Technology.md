@@ -31,7 +31,7 @@ The technologies were selected with a few things in mind: 1) To be beginner frie
 
 #### Infrastructure
 
-For all versions and environments, domain services are handled by AWS Route 53
+For all versions and environments, domain services are handled by AWS Route 53 and dev and prod mongodb are on mongodb atlas.
 
 - [Docker](https://www.docker.com/)
 - [Heroku](https://devcenter.heroku.com/categories/reference)
