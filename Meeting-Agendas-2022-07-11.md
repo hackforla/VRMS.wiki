@@ -8,9 +8,10 @@
 
 ## Things we plan to discuss
 - [ ] Meetings and thoughts on how to run them!
-    - [ ] Note taker
-    - [ ] time keeper
     - [ ] Agendas
+    - [ ] Note taker
+    - [ ] Time keeper
+    - [ ] Facilitator
 - [ ] Review [v0.3 project board](https://github.com/hackforla/VRMS/projects/2)
   - [ ] In progress column
   - [ ]  prioritized backlog
