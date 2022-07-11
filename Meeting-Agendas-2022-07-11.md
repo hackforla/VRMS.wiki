@@ -2,17 +2,17 @@
 
 ## Pre-work to prep for meeting
 
-* Update issues
+- [ ] Update issues
 
 ## Who was there?
 
 ## Things we plan to discuss
 
-* Review [v0.3 project board](https://github.com/hackforla/VRMS/projects/2)
-> *  In progress column
-> *  prioritized backlog
-> > *  Make sure that everyone has an issue
-> > *  Have a discussion on which issues need to be done before moving to v0.4, and which ones could potentially never be completed
+- [ ] Review [v0.3 project board](https://github.com/hackforla/VRMS/projects/2)
+  - [ ] In progress column
+  - [ ]  prioritized backlog
+    - [ ] Make sure that everyone has an issue
+    - [ ] Have a discussion on which issues need to be done before moving to v0.4, and which ones could potentially never be completed
 
 ## What we actually discussed
 
