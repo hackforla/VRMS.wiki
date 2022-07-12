@@ -24,5 +24,9 @@
 ## What we actually discussed
 
 ## Additional notes
+ Things to go over in the dev meeting
+- Josh's redesign of the project page
+- moving things form the prioritized backlog into the icebox
+- 
 
 ## Upcoming Milestones
