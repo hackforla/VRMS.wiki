@@ -30,9 +30,10 @@
 ## What we actually discussed
 - [ ] Meetings
     - [ ] Each team member will take on a role for each meeting: (1)Facilitator, (2) Note taker, or (3) Time Keeper. We can rotate each time.
-    - [ ] In addition to uploading new meeting agendas in the wiki each week, the agendas are also accessible via VRMS Google Drive.
+    - [ ] Assigned to Judy: In addition to uploading new meeting agendas in the wiki each week, the agendas are also accessible via VRMS Google Drive.
     - [ ] Meeting Google doc links will also be cross-posted in wiki meeting agendas for easy referencing.
     - [ ] Create how to run meeting guideline: Julia will start this document and post on wiki. Team members will rotate or owned by Julia?
+- [ ] Reviewed [v0.3 project board](https://github.com/hackforla/VRMS/projects/2) - See additional notes from Josh below.
 - [ ] Design
     - [ ] Julia and Judy will contact Adam to get more information about users / features.
     - [ ] Josh will attend Thursday's design meeting to go over the Figma files. Anyone else will attend?
