@@ -3,6 +3,7 @@
 ## Before the meeting
 - [ ] Prepare any issues you want to discuss 
 - [ ] Add issues to agenda for approval
+- [ ] Delegate roles to team members
 
 ## Who was there?
 - 
