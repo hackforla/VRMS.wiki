@@ -1,4 +1,4 @@
-# Meeting Information
+## Meeting Information
 #### [Meeting times can be found at the Hack for LA website](https://www.hackforla.org/projects/vrms)
 
 #### [How we run team meetings](https://github.com/hackforla/VRMS/wiki/How-We-Run-Team-Meetings)
