@@ -22,7 +22,8 @@
 ## What we actually discussed
 - Welcome My!
 - Kaban Board 
-  - Discussed how the Kaban board works and where the Kaban how-to document is located.
+  - Discussed how the Kaban board works and where the Kaban how-to document is located
+    https://docs.google.com/document/d/11Fe7mNdmPBP5bD_yLJ1C0_I1TmoK47AuHHrdhdDyWCs/edit
   - Create an issue for PM to create a user flow on how to use the Kaban board.
 - MVP v0.4 Requirements
    - Bonnie confirms that she wants all features on this document.
