@@ -8,16 +8,21 @@
 
 
 ## Things we plan to discuss
-- [ ] Welcoming Alex and My to VRMS!
-- [ ] Go over how to run a team meeting in the wiki, assign responsibilities and agree on the agenda
-- [ ] Assign team members to the following roles
-    - [ ] Note taker
-    - [ ] Time keeper
-    - [ ] Facilitator
+- [ ] Welcoming Alex and My to VRMS! - 10min
+- [x] Go over how to run a team meeting in the wiki, assign responsibilities and agree on the agenda
+- [x] Assign team members to the following roles
+    - [x] Note taker - Julia
+    - [x] Time keeper - Judy
+    - [x] Facilitator - Joooosh
 - [ ] Design Team
-  - [ ] Review Google Drive documents - which ones are current and which ones should be archived?
-  - [ ] Discuss with Alex how to maintain the documents
-- [ ] Dev Team: Review [v0.3 project board](https://github.com/hackforla/VRMS/projects/2)
+  - [ ] Review Google Drive documents - which ones are current and which ones should be archived and how can we maintain? - 15 min
+  - [ ] Alex's big questions - 5min
+  - [ ] Julias problem statement - 5min
+- [ ] closing and action items - 5min
+
+
+
+- [ ] Dev Team: Review [v0.3 project board](https://github.com/hackforla/VRMS/projects/2) - 0min
   - [ ] In progress column
   - [ ]  prioritized backlog
     - [ ] Make sure that everyone has an issue
