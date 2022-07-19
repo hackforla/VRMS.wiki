@@ -1,4 +1,4 @@
-# Monday, July 18, 2022 Meeting Agenda
+# Monday, July 25, 2022 Meeting Agenda
 
 ## Pre-work to prep for meeting
 
