@@ -8,7 +8,7 @@
 
 
 ## Things we plan to discuss
-- [ ] Welcoming Alex and My to VRMS! - 10min
+- [x] Welcoming Alex and My to VRMS! - 10min
 - [x] Go over how to run a team meeting in the wiki, assign responsibilities and agree on the agenda
 - [x] Assign team members to the following roles
     - [x] Note taker - Julia
