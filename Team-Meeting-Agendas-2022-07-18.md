@@ -32,6 +32,16 @@
 
 
 ## Additional notes
+Next meeting
+- demo the current v0.4
+
+Action items
+- shaun and josh, look at the broken app
+- shaun prep the demo of v0.4
+- josh review shaun pr
+- josh needs to recruit devs
+- finalize problem statement
+- develop a new user journey onboarding specific from volunteer point of view
 
 
 ## Upcoming Milestones
