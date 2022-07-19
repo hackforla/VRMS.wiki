@@ -7,7 +7,7 @@
     - Make sure there are action items at the end of every meeting
     - Check in with note taker that all important information is recorded
     - Make sure issues are created and assigned to team members
-    - Catalog the conversation by simultenously commenting on issues while discussing them in the meeting
+    - Catalog the conversation by simultaneously commenting on issues while discussing them in the meeting
 
 - **Time Keeper** Keeps track of time for agenda items.
     - Has to be good at allocating extra time for items that go over time
