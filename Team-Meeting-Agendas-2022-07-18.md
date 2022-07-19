@@ -34,20 +34,20 @@
     - [ ] Have a discussion on which issues need to be done before moving to v0.4, and which ones could potentially never be completed
 
 ## What we actually discussed
-We assigned team roles and time frames to the agenda
-We introduced ourselves to the team and explained how we run meetings and keep track of the wiki page
-Josh shared his screen and showed us how we get to the wiki page
-Dev team: talk about issues on Thursday (they stayed after the meeting to talk about how the app is broken down)
-Julia briefly mentioned the needs of HfLa and the Design systems insights and concerns:
-Retention of volunteers
-Lack of documentation
-Offboarding
-We went over the drive documents and focused on: MVP v0.4 requirements. 
-Discussing the scope and goal for v4
-We are designing for desktop first
-We are going over users and their needs focusing on general volunteers
-Dev team should look over the dev folders in the drive to decide what’s still relevant
-Design team will define a new problem statement and create a new user flow to focus on for v4
+- We assigned team roles and time frames to the agenda
+- We introduced ourselves to the team and explained how we run meetings and keep track of the wiki page
+- Josh shared his screen and showed us how we get to the wiki page
+- Dev team: talk about issues on Thursday (they stayed after the meeting to talk about how the app is broken down)
+- Julia briefly mentioned the needs of HfLa and the Design systems insights and concerns:
+    - Retention of volunteers
+    - Lack of documentation
+    - Offboarding
+- We went over the drive documents and focused on: MVP v0.4 requirements. 
+- Discussing the scope and goal for v4
+    - We are designing for desktop first
+    - We are going over users and their needs focusing on general volunteers
+- Dev team should look over the dev folders in the drive to decide what’s still relevant
+- Design team will define a new problem statement and create a new user flow to focus on for v4
 
 
 ## Additional notes
