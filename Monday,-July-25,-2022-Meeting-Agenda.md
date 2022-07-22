@@ -16,6 +16,8 @@
 - [ ] PM (10 mins)
    - [ ] Google Drive cleanup status check
    - [ ] Sitting in on next onboard meeting (Tuesday Aug 9, 6pm PT)
+   - [ ] Writing issues as user stories!
+
 
 - [ ] Design Team
   - [ ] Problem Statement
