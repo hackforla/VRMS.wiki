@@ -4,7 +4,10 @@
 - [ ] Team members should update their issues
 
 ## Who was there?
-- 
+- Judy
+- Josh
+- My
+- Julia
 
 ## Things we plan to discuss
 - [ ] Design Systems research findings, how VRMS goals align with HfLA needs
