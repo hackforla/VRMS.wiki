@@ -25,6 +25,7 @@
 - [ ] Design Team
   - [ ] Problem Statement
   - [ ] Onboarding User Journey Flow
+  - [ ] Bonnie wants functionality first --> mobile
   
 - [ ] Dev Team
   - [ ] Dev recruitment updates
