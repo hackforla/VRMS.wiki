@@ -17,8 +17,10 @@
    - [ ] Google Drive cleanup status check
    - [ ] Sitting in on next onboard meeting (Tuesday Aug 9, 6pm PT)
    - [ ] Goals: decrease 2.5 hour Avg. onboarding time. Bonnie update (Improve the onboarding form: no verification/validation process).
+   - [ ] Fang (from people depot team) joining next Monday July 27th meeting.
 
-
+[Onboarding form.pdf](https://github.com/hackforla/VRMS/files/9174737/Onboarding.form.pdf)
+[Global onboarding form.pdf](https://github.com/hackforla/VRMS/files/9174738/Global.onboarding.form.pdf)
 
 - [ ] Design Team
   - [ ] Problem Statement
