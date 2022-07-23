@@ -16,7 +16,8 @@
 - [ ] PM (10 mins)
    - [ ] Google Drive cleanup status check
    - [ ] Sitting in on next onboard meeting (Tuesday Aug 9, 6pm PT)
-   - [ ] Writing issues as user stories!
+   - [ ] Goals: decrease 2.5 hour Avg. onboarding time. Bonnie update (Improve the onboarding form: no verification/validation process).
+
 
 
 - [ ] Design Team
