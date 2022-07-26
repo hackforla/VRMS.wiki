@@ -42,6 +42,12 @@ https://docs.google.com/spreadsheets/d/1OriRsMHuD26UIZQ5bEsnikqWkLVfTVbQVKZi5RC-
 
 Define new requirements for this new form, so People Depot team can start building.
 
+Port V3 to V4. 
+
+Identify features that need to be kept for V3 to V4.
+-
+
+
 
 ## Additional notes
 Next meeting
