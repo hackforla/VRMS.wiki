@@ -45,7 +45,12 @@ Define new requirements for this new form, so People Depot team can start buildi
 Port V3 to V4. 
 
 Identify features that need to be kept for V3 to V4.
--
+Edit projects, edit meeting time, add people to roster and search people, and different permission level
+Volunteer check-in.
+
+vs.
+
+Add new features in V3 vs rebuild in v4.
 
 
 
