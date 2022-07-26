@@ -40,23 +40,29 @@ Links -
 https://drive.google.com/drive/u/0/folders/1yiIBqWFfBJeUOCb42XjJp_SuVc2HOsYJ
 https://docs.google.com/spreadsheets/d/1OriRsMHuD26UIZQ5bEsnikqWkLVfTVbQVKZi5RC-8TA/edit#gid=2103419749
 
-Define new requirements for this new form, so People Depot team can start building.
+Question to be answered:
 
-Port V3 to V4. 
+a) Port V3 to V4 and rewrite. Identifying features that need to be kept for V3 to V4 (Edit projects, edit meeting time, add people to roster and search people, and different permission level, Volunteer check-in)
+Pros: Will be able to fix bugs and start clean
+Cons: Will take longer to add on new features that would help onboarding
 
-Identify features that need to be kept for V3 to V4.
-Edit projects, edit meeting time, add people to roster and search people, and different permission level
-Volunteer check-in.
 
 vs.
 
-Add new features in V3 vs rebuild in v4.
+Add new features in existing V3.
+-Pros: Can start claiming small wins (I.e. improving the forms to cut down on onboarding time)
+-Cons: May have long term consequences, in terms of bugs and messy code.
+
+To be discussed at next dev meeting.
 
 
 
 ## Additional notes
 Next meeting
-
+- [ ] Dev Team
+  - [ ] Dev recruitment updates
+  - [ ] Demo V4
+  - [ ] Dev Team: Review [v0.3 project board](https://github.com/hackforla/VRMS/projects/2)
 
 
 
