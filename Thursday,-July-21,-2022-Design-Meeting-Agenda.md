@@ -19,7 +19,23 @@
 
 
 ## What we actually discussed
-- 
+- [x] Design System
+  - HFLA is implementing a design system that sets the ground rules for every team to follow.
+  - The goal is to make an easy off-boarding process so information will retain continuity.
+  - 4 core issues:
+    1. Documentation / organizational memory
+    2. Messiness in skills levels, team components, and knowledge.
+    3. Knowledge gap among different roles
+    4. Lack of internal resources.
+- [x] Adam Spar Meeting
+  - Ask Adam how to get editor access to Figma.
+  - What is the next step for V0.4.
+  - Julia and Alex will sit at the next volunteer onboarding meeting.
+  - The onboarding process has been complicated and frustrating.
+- [x] Bonnie joined the Design meeting
+ - Concerned that VRMS will be so complicated to use that she'd rather go back to the old way of managing onboarding.
+ - Will join the Adam Spar meeting on Friday 7/22/22.
+ - Reminded the Design team that every screen should use components.
 
 ## Additional notes
 - 
