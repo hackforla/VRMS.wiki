@@ -40,6 +40,8 @@ Links -
 https://drive.google.com/drive/u/0/folders/1yiIBqWFfBJeUOCb42XjJp_SuVc2HOsYJ
 https://docs.google.com/spreadsheets/d/1OriRsMHuD26UIZQ5bEsnikqWkLVfTVbQVKZi5RC-8TA/edit#gid=2103419749
 
+Define new requirements for this new form, so People Depot team can start building.
+
 
 ## Additional notes
 Next meeting
