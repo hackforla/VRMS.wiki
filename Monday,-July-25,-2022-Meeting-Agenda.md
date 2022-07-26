@@ -34,6 +34,11 @@
 
 
 ## What we actually discussed
+Brian + Charity: Google Drive Migration. Bonnie showed us how to migrate google shared drive.
+
+Links -
+https://drive.google.com/drive/u/0/folders/1yiIBqWFfBJeUOCb42XjJp_SuVc2HOsYJ
+https://docs.google.com/spreadsheets/d/1OriRsMHuD26UIZQ5bEsnikqWkLVfTVbQVKZi5RC-8TA/edit#gid=2103419749
 
 
 ## Additional notes
