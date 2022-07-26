@@ -53,6 +53,8 @@ Add new features in existing V3.
 -Pros: Can start claiming small wins (I.e. improving the forms to cut down on onboarding time)
 -Cons: May have long term consequences, in terms of bugs and messy code.
 
+Option 3: Would we able to prioritize working on v4 onboarding features and claiming small wins and then port over V3 to V4 after?
+
 To be discussed at next dev meeting.
 
 
