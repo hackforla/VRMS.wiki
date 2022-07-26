@@ -8,6 +8,10 @@
 - Josh
 - My
 - Julia
+- Alex
+- Bonnie
+- Shaun
+- Kat
 
 ## Things we plan to discuss
 - [ ] Design Systems research findings, how VRMS goals align with HfLA needs
