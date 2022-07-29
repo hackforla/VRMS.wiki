@@ -31,7 +31,7 @@
 
 **Question to be answered:
 
-a) Port V3 to V4 and rewrite. Identifying features that need to be kept for V3 to V4 (Edit projects, edit meeting time, add people to roster and search people, and different permission level, Volunteer check-in)
+a) Port V3 to V4 and rewrite. Identifying features that need to be kept for V3 to V4 (add projects, edit meeting time, add project admins to project, add people to roster and search people, and different permission level, Volunteer check-in)
 Pros: Will be able to fix bugs and start clean
 Cons: Will take longer to add on new features that would help onboarding
 
