@@ -15,13 +15,15 @@
 
 - [ ] PM (10 mins)
    - [ ] Google Migration Status Update
+   - [ ] Bonnie update: which features are priority
+   - [ ] Dev team request: Needs user stories and user journeys for V3 features prioritized
 
 - [ ] Design Team
-  - [ ] 
+  - [ ] Figma Permission update
   
 - [ ] Dev Team
   - [ ] Dev recruitment updates
-  - [ ] Demo V4
+  - [ ] Demo V3 and Demo v4
   - [ ] Outstanding questions **
   - [ ] Dev Team: Review [v0.3 project board](https://github.com/hackforla/VRMS/projects/2)
 
@@ -30,19 +32,6 @@
 
 
 **Question to be answered:
-
-a) Port V3 to V4 and rewrite. Identifying features that need to be kept for V3 to V4 (add projects, edit meeting time, add project admins to project, add people to roster and search people, and different permission level, Volunteer check-in)
-Pros: Will be able to fix bugs and start clean
-Cons: Will take longer to add on new features that would help onboarding
-
-
-vs.
-
-Add new features in existing V3.
--Pros: Can start claiming small wins (I.e. improving the forms to cut down on onboarding time)
--Cons: May have long term consequences, in terms of bugs and messy code.
-
-Option 3: Would we able to prioritize working on v4 onboarding features and claiming small wins and then port over V3 to V4 after?
 
 To be discussed at next dev meeting.
 
