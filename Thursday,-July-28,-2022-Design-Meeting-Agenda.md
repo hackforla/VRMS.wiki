@@ -36,3 +36,4 @@
 ## Action Items
 - [ ] Get access to Figma files to clean up the screens.
 - [ ] Julia will send a reminder email to Tanya.
+- [ ] Everyone can watch the Zoom meeting recording on their own time.
