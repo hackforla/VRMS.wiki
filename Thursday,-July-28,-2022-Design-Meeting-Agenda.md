@@ -35,4 +35,4 @@
 
 ## Action Items
 - [ ] Get access to Figma files to clean up the screens.
-- [ ] Deadline to wait for Tanya is Monday 8/1/22 to respond before making a copy of the Figma files.
+- [ ] Julia will send a reminder email to Tanya.
