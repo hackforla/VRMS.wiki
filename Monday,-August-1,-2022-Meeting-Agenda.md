@@ -19,21 +19,22 @@
    - [ ] Dev team request: Needs user stories and user journeys for V3 features prioritized
 
 Priority: 
-
-    Project level admins need to edit and create new meeting times
-    Bonnie needs to be able to edit user access levels to different projects
-    Volunteer check-in
+    1. Project level admins need to edit and create new meeting times
+    2. Bonnie needs to be able to edit user access levels to different projects
+    3. Volunteer check-in
 
 Non-Priority:
 
-    Delete/edit project information
-    events page
-    stats page
-    Add people to roster and search people
+    1. Delete/edit project information
+    2. events page
+    3. stats page
+    4. Add people to roster and search people
+
+- dev.vrms.io: share email address to get access.
 
 - [ ] Dev Team (10 mins)
   - [ ] Dev recruitment updates
-  - [ ] Demo V3 and Demo v4
+  - [ ] Demo v4
   
 - [ ] Design Team (10 mins)
   - [ ] Figma Permission update
