@@ -18,14 +18,16 @@
    - [ ] Bonnie update: which features are priority
    - [ ] Dev team request: Needs user stories and user journeys for V3 features prioritized
 
-- [ ] Design Team
-  - [ ] Figma Permission update
-  
 - [ ] Dev Team
   - [ ] Dev recruitment updates
   - [ ] Demo V3 and Demo v4
   - [ ] Outstanding questions **
   - [ ] Dev Team: Review [v0.3 project board](https://github.com/hackforla/VRMS/projects/2)
+
+- [ ] Design Team
+  - [ ] Figma Permission update
+  
+
 
 
 ## What we actually discussed
