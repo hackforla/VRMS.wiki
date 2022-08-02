@@ -9,9 +9,9 @@
 
 ## Things we plan to discuss
 - [ ] Assign team members to the following roles
-    - [ ] Note taker - 
-    - [ ] Time keeper -
-    - [ ] Facilitator - 
+    - [ ] Note taker - Julia
+    - [ ] Time keeper - Josh
+    - [ ] Facilitator - Alex
 
 - [ ] PM (10 mins)
    - [ ] Google Migration Status Update
@@ -31,15 +31,11 @@ Non-Priority:
     stats page
     Add people to roster and search people
 
-
-
-- [ ] Dev Team
+- [ ] Dev Team (10 mins)
   - [ ] Dev recruitment updates
   - [ ] Demo V3 and Demo v4
-  - [ ] Outstanding questions **
-  - [ ] Dev Team: Review [v0.3 project board](https://github.com/hackforla/VRMS/projects/2)
-
-- [ ] Design Team
+  
+- [ ] Design Team (10 mins)
   - [ ] Figma Permission update
   
 
