@@ -74,7 +74,7 @@ Next meeting:
     3. Volunteer check-in
 
 
-##Action Items
+## Action Items
 
 - [ ] Design team will go over figma files and duplicate the important ones
 - [ ] Dev team will write specific issues to start recruiting
