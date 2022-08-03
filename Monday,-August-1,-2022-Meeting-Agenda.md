@@ -45,6 +45,24 @@ Non-Priority:
 
 ## What we actually discussed
 
+- We're trying to prioritize which features Bonnie needs to move from v3 to v4 (onboarding)
+- Alex send an email to Bonnie to ask about features, we’re waiting for response
+- Shaun will screenshot what v3 features we need to pour over
+- Dev team will look over the features that are priority and not and confirm them
+- Shaun is sharing his screen, v4:
+    - Create an account, enter email and password
+    - Sign up, get confirmation code from email
+    - Add first and last name
+    - Homepage
+- He will share screenshots of the components that exist for v4
+- The dev team has two open roles for developers in the SWE CoP
+    - We need to make sure we have clear issues for us to recruit devs
+    - We need to clean out the google drive files
+- Tanya did not get back to us about transferring figma ownership to VRMS
+    - We will probably need to go over the pages, decide which ones are relevant and duplicate them ourselves
+    - The design team will meet 08/02 at 7pm to tackle this
+- We need to sign into the VRMS Figma team project (with vrms email) to be able to duplicate files
+- Alex and Judy got access of v3 VRMS app
 
 
 ## Additional notes
@@ -55,6 +73,12 @@ Next meeting:
     2. Bonnie needs to be able to edit user access levels to different projects
     3. Volunteer check-in
 
+
+##Action Items
+
+- [ ] Design team will go over figma files and duplicate the important ones
+- [ ] Dev team will write specific issues to start recruiting
+- [ ] Dev team look over priority features and confirm them
 
 
 
