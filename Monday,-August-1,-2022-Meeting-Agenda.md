@@ -22,7 +22,10 @@ Priority:
 
     1. Project level admins need to edit and create new meeting times
     2. Bonnie needs to be able to edit user access levels to different projects
-    3. Volunteer check-in
+    3. Bonnie needs to be able to add new project
+    4. Volunteer check-in
+   
+
 
 Non-Priority:
 
