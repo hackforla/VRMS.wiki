@@ -40,7 +40,7 @@
 
 
 ## Additional notes
-Next meeting:
+With Fang: 
 
 
 
