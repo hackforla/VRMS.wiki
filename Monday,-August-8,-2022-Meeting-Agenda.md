@@ -40,7 +40,8 @@
 
 
 ## Additional notes
-With Fang: 
+With Fang-
+- Screenshots of the userflow + Figma
 
 
 
