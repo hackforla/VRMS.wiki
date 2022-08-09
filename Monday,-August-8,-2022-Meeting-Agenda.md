@@ -18,8 +18,9 @@
   - [ ] Dev recruitment updates
   - [ ] Confirm v3 priorities
   
-- [ ] Design Team (10 mins)
+- [ ] Design Team (15 mins)
   - [ ] Figma Page duplication update
+  - [ ] Google drive & file migration
 
 - [ ] PM (20 mins)
    - [ ] Workshop new v0.4 Kanban board on priority features:
