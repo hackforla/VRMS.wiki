@@ -11,7 +11,9 @@
     - [ ] Note taker -
     - [ ] Time keeper - 
     - [ ] Facilitator - 
+
 - [ ] New Figma file and organization system
+
 - [ ] Onboarding flow and priority issues
     - [ ] for v3
     - [ ] for v4
