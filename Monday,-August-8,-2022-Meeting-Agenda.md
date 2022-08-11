@@ -1,4 +1,4 @@
-# Monday, August 1, 2022 Meeting Agenda
+# Monday, August 8, 2022 Meeting Agenda
 
 ## Pre-work to prep for meeting
 
