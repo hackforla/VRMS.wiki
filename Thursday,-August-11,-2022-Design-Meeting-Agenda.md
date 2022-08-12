@@ -4,13 +4,15 @@
 - [ ] Team members should update their issues
 
 ## Who was there?
+- Julia
+- My
 - 
 
 ## Things we plan to discuss
 - [ ] Assign team members to the following roles
     - [ ] Note taker -
     - [ ] Time keeper - 
-    - [ ] Facilitator - 
+    - [ ] Facilitator - Julia
 
 - [ ] New Figma file and organization system
 
