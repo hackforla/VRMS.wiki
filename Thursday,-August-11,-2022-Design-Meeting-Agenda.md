@@ -4,9 +4,8 @@
 - [ ] Team members should update their issues
 
 ## Who was there?
-- Julia
 - My
-- 
+- Julia 
 
 ## Things we plan to discuss
 - [ ] Assign team members to the following roles
