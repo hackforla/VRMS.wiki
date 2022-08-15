@@ -33,4 +33,7 @@
 ## Upcoming Milestones
 
 ## Action Items
-- [ ] 
+- [ ] Design team will come up with user flows for each user story
+- [ ] Design team will create sitemap of v4 
+- [ ] Design team will start designing screens for the priority features 
+
