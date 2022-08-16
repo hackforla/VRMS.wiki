@@ -13,6 +13,10 @@
 
 
 ## What we actually discussed
+-Discussed Trillium participation
+-Can we record meetings for Trillium? Everyone voted yes.
+-Use Kanban board to assign tickets asynchronously
+
 Dev Team Breakout session
 - [ ] 
 
