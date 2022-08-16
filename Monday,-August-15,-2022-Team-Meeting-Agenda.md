@@ -21,7 +21,13 @@ Dev Team Breakout session
 - [ ] 
 
 Design Team Breakout session
-- [ ] 
+* Julia to create a style guide for the design team to follow
+* Julia over user story flows with team 
+* User story 1: Julia
+* User story 2: Judy
+* USer story 3: My
+* User story 4: Julia
+
 
 
 
