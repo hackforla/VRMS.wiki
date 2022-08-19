@@ -4,6 +4,7 @@
 #### [How we run team meetings](https://github.com/hackforla/VRMS/wiki/How-We-Run-Team-Meetings)
 
 ## Upcoming Meeting Agendas
+#### [August 18, 2022 Design Meeting Agenda](https://github.com/hackforla/VRMS/wiki/Thursday,-August-18,-2022-Design-Meeting-Agenda)
 #### [August 15, 2022 Team Meeting Agenda](https://github.com/hackforla/VRMS/wiki/Monday,-August-15,-2022-Team-Meeting-Agenda) 
 
 ## Past Meeting Agendas
