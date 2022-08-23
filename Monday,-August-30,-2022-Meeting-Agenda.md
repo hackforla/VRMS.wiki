@@ -17,6 +17,8 @@
 
 - [ ] PM (10 mins)
    - [ ] Let's talk metrics: What are we trying to improve? (WAU, # of clicks?, avg. onboarding time, etc)
+   - [ ] Question: Who will be assigning volunteers to projects? Would this fall under Bonnie's task as she has user access level editing authority? Or would this fall under the Project Level Admin?
+
    - [x] Reminder about Design workshop date: September 12th (30 mins)
  
 
