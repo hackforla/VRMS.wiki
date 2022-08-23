@@ -5,22 +5,21 @@
 
 ## Things we plan to discuss
 - [ ] Assign team members to the following roles
-    - [ ] Note taker - 
-    - [ ] Time keeper - 
+    - [ ] Note taker - My
+    - [ ] Time keeper - Judy
     - [ ] Facilitator - Alex
 
 - [ ] Dev Team (5 mins)
     - [ ] Database structure updates
   
 - [ ] Design Team (40 mins)
-  - [ ] Go over lofi user flow for story #1 -Julia (10 mins)
   - [ ] Go over lofi user flow for story #2 - Judy (10 mins)
-  - [ ] Go over lofi user flow for story #2 - My (10 mins)
-  - [ ] Discussion (10 mins)
+  - [ ] Go over lofi user flow for story #3 - My (10 mins)
+  - [ ] Discussion (20 mins)
 
 - [ ] PM (5 mins)
-   - [ ] Design workshop date: Aug 5th?
-   - [ ] Dev workshop date: Aug 12th? 
+   - [ ] Design workshop date: Aug 5th
+   - [ ] Dev workshop date: Aug 12th
 
 *** Reference
 1. Story #1: As a Project Level Admin, I need to be able to create and edit meeting times, so that I can keep HackforLA events page up-to-date.
