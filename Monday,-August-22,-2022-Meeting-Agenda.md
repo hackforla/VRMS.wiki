@@ -34,7 +34,8 @@
 
 **Notes:
 -Bonnie needs to edit time, add project, edit user access levels
-
+-My brought up a good point: We should think about what onboarding would look like and the information to be collected because that will affect the design for the current user stories (#1-4).
+-Point of discussion: Who will be assigning volunteers to projects? Would this fall under Bonnie's task as she has user access level editing authority? Or would this fall under the Project Level Admin?
 
 ## Additional notes
 
