@@ -1,4 +1,4 @@
-# Monday, August 8, 2022 Meeting Agenda
+# Monday, August 22, 2022 Meeting Agenda
 
 ## Who was there?
 
