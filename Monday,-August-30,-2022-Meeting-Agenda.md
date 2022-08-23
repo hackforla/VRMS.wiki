@@ -12,7 +12,7 @@
 - [x] Dev Team (10 mins)
     - [x] JB's teachable moments
   
-- [ ] Design Team (40 mins)
+- [ ] Design Team (20 mins)
   - [ ] Design updates
 
 - [ ] PM (10 mins)
