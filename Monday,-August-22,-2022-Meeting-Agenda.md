@@ -31,6 +31,9 @@
 
 
 ## What we actually discussed
+- Josh is going to have a meeting on Thursday to discuss how to hold all the project's information in the database.
+- Judy and My shared wireframes of user flow 2 and 3
+- Discussed how Bonnie should be able to edit project-related details on multiple screens (e.g assigning volunteers and access level, etc.)
 
 **Notes:
 -Bonnie needs to edit time, add project, edit user access levels
