@@ -40,8 +40,8 @@
 
 ## Additional notes
  Things to go over in the dev meeting
-- Josh's redesign of the project page
-- Moving things from the prioritized backlog into the icebox
-- Meeting Google Doc [link](https://docs.google.com/document/d/1PqmDtOtYPSEP-7naF2eJCTB-EQhB4dFCefxKRVnQWEM/edit?usp=sharing)
+  - [ ] Josh's redesign of the project page
+  - [ ] Moving things from the prioritized backlog into the icebox
+  - [ ] Meeting Google Doc [link](https://docs.google.com/document/d/1PqmDtOtYPSEP-7naF2eJCTB-EQhB4dFCefxKRVnQWEM/edit?usp=sharing)
 
 ## Upcoming Milestones
