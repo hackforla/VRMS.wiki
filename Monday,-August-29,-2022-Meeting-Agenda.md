@@ -15,6 +15,7 @@
   
 - [ ] Design Team (10 mins)
   - [ ] Design updates
+  - [ ] Question for Dev Team? Is Bonnie using V3 currently?
 
 - [ ] PM (25 mins)
    - [ ] Let's talk metrics: What are we trying to improve? (WAU, # of clicks?, avg. onboarding time, etc) (10 mins)
