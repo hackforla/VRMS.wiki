@@ -5,8 +5,8 @@
 
 ## Things we plan to discuss
 - [ ] Assign team members to the following roles
-    - [ ] Note taker - 
-    - [ ] Time keeper - 
+    - [x] Note taker - Julia
+    - [x] Time keeper - Kat
     - [x] Facilitator - Alex
 
 - [ ] Dev Team (15 mins)
