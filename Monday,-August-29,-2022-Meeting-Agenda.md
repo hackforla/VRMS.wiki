@@ -9,9 +9,9 @@
     - [x] Time keeper - Kat
     - [x] Facilitator - Alex
 
-- [ ] Dev Team (15 mins)
-    - [ ] JB's teachable moments (10 mins)
-    - [ ] Updates on backend decision (5 mins)
+- [ ] Intros (15 mins)
+    - [ ] Trillium
+    - [ ] Tim
   
 - [ ] Design Team (10 mins)
   - [ ] Design updates
