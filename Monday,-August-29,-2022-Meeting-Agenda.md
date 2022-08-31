@@ -47,7 +47,7 @@
 
 
 ## Action Items
--[ ] Fill out Team Alignment Deck by Sept. 12th
+- [ ] Fill out Team Alignment Deck by Sept. 12th
 
 
 
