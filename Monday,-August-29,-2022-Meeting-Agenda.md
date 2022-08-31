@@ -27,9 +27,7 @@
 
 
 ## What we actually discussed
-  - [ ] 
 
-**Notes:
 - Josh section was moved to another time, he left to talk to Bonnie for a while, instead we’re doing intros.
     - Trillium’s a bootcamp grad and self taught developer and it’s his first time meeting with VRMS.
 - Design team went over their bit
@@ -40,7 +38,7 @@
     - Tim is working on a Slack app that is similar to VRMS feature wise
     - We are continuing to work on VRMS with our current technologies but we would love Tim’s help and input during production, while he continues working on his project
 - Alex went over his slide deck. The purpose is for us to each fill in the cards with our names and to get to know each other and our work styles, etc.
-- Next Monday, Sept 5h is labor day! WE ARE NOT MEETING. We will resume our meetings the following Thuursday Sept 8th
+- Next Monday, Sept 5h is labor day! WE ARE NOT MEETING. We will resume our meetings the following Thursday Sept 8th
 - Design team is going to meet on Wednesday at 8pm instead of Thursday and work on finishing IA docs
 
 ## Additional notes
