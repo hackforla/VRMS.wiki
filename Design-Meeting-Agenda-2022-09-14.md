@@ -11,8 +11,8 @@
     - [ ] Onboarding flow
     - [ ] Team Library and UI kit
     - [ ] Other Q's
-- [ ] Develop User Story 4 (15-20)
-- [ ] Talk about general layout and look (15-20)
+- [ ] Develop User Stories (15-20)
+- [ ] Talk about general layout and look, Dashboard (15-20)
 - [ ] Closing statements, action items (10-20)
 
 ## What we actually discussed
