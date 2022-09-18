@@ -17,7 +17,7 @@
     - [X] Other Q's
 - [X] Develop User Stories (15-20)
 - [ ] Talk about general layout and look, Dashboard (15-20)
-- [ ] Closing statements, action items (10-20)
+- [X] Closing statements, action items (10-20)
 
 ## What we actually discussed
 - Use the v4.0 UI Requirement Google Doc to start the design.
