@@ -4,12 +4,12 @@
 
 ## Things we plan to discuss
 - [ ] Assign team members to the following roles (5 mins)
-    - [ ] Note taker - 
-    - [ ] Time keeper - 
+    - [x] Note taker - Josh
+    - [x] Time keeper - Amanda
     - [x] Facilitator - Alex
 
 - [ ] Dev (5 mins)
-   - [ ] Dev updates
+   - [ ] Dev updates: Tim
 
 - [ ] Design Team (5 mins)
   - [ ] Design updates
