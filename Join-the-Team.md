@@ -45,6 +45,6 @@ Get acquainted with accessibility: https://www.ada.gov/pcatoolkit/chap5toolkit.h
 
 ***
 ### Offboarding
-
+- Leads needs to keep their team accountable to make sure documentation is being written after every update
 ***
 [Back to Home](https://github.com/hackforla/VRMS/wiki/Home)
