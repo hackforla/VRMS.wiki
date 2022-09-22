@@ -24,7 +24,6 @@
 
 #### Agenda Template
 ```
-# Monday, July 10, 2022 Meeting Agenda
 
 ## Before the meeting
 - [ ] Team members should update their issues
