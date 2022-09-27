@@ -4,8 +4,8 @@
 
 ## Things we plan to discuss
 - [ ] Assign team members to the following roles (5 mins)
-    - [ ] Note taker - 
-    - [ ] Time keeper - 
+    - [ ] Note taker - Amanda
+    - [ ] Time keeper - Timekeeper
     - [ ] Facilitator - Alex
 
 - [ ] Dev (5 mins)
