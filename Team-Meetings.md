@@ -5,7 +5,7 @@
 
 ## Upcoming Meeting Agendas
 
-#### [October 24, 2022 Team Meeting Agenda](https://github.com/hackforla/VRMS/wiki/Monday,-October-24,-2022-Meeting-Agenda
+#### [October 24, 2022 Team Meeting Agenda](https://github.com/hackforla/VRMS/wiki/Monday,-October-24,-2022-Meeting-Agenda)
 
 
 
