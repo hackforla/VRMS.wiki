@@ -18,8 +18,8 @@
 - [ ] Prioritization Poker
    - [ ] Team activity
 
-- [ ] Prioritization Poker
-   - [ ] Team activity
+- [ ] Summary for this week
+   
 
 ## What we actually discussed
 
