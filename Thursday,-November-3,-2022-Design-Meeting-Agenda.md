@@ -14,6 +14,7 @@
     - [ ] Prioritize issues
     - [ ] Write documentation
     - [ ] Organize ourselves to pick up where we left off
+- [ ] Issue created to update VRMS project page on Hfla site
 
 ## What we actually discussed
 - 
