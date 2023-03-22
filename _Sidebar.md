@@ -1,4 +1,4 @@
-### [Home](https://github.com/hackforla/VRMS/wiki/Home)
+### [Home](Home)
 #### [Introduction](Introduction)
 #### [Join the Team](Join-the-Team)
 #### [Development Guidelines](Development-Guidelines)
