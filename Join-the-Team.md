@@ -9,7 +9,7 @@ See below to find a sequence of immediate action steps:
 
 **Web Developer or Data Scientist**
 1. Read the [Project Introduction](https://github.com/hackforla/VRMS/wiki/Introduction)
-2. Review the [Development Board](https://github.com/hackforla/VRMS/projects/2) _Prioritized Backlog_, _In-Progress_, and _Done_ lists to get a sense of current/recent tickets. Don't worry if you don't see anything at the correct difficulty level for you. 
+2. Review the [Development Board](https://github.com/hackforla/VRMS/projects/12) _Prioritized Backlog_, _In-Progress_, and _Done_ lists to get a sense of current/recent tickets. Don't worry if you don't see anything at the correct difficulty level for you. 
 3. If you like what you see, join the [project Slack channel](https://hackforla.slack.com/archives/CRGH5HM0Q)
 4. Post on Slack identifying that you read this part of the Wiki, why you like this project, how you'd like to contribute, and what relevant skills you have to offer; request a short onboarding meeting. Don't worry if you're green, we will find the right way for you to contribute while learning.
 5. During onboarding you will complete the following required actions: receive access to project's **Google Drive** and **GitHub** repo, enable **Github 2FA**
