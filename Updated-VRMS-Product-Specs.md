@@ -9,8 +9,9 @@ In future iterations of VRMS, each project will have a number of different proje
   * IF there are recurring events still associated with the project, a will modal be displayed stating "Please delete this project's recurring event(s). Projects cannot be deleted if they have any open events."
 
 <details>
-<summary>Current designs showing how this will work here:</summary>
+<summary>Current designs:</summary>
 <br>
+[Figma](https://www.figma.com/file/pIxFTL62Nx2XyQdZy1fR6f/%F0%9F%96%8C%EF%B8%8FVRMS-Design%F0%9F%96%8C%EF%B8%8F?type=design&node-id=2916%3A4732&mode=design&t=cyW6r7aVygrhGG9y-1)
 
 ![Edit v2](https://github.com/hackforla/VRMS/assets/134463646/ae496024-d2e3-42ef-88ed-4979ab01ca22)
 
