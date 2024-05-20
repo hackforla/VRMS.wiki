@@ -9,8 +9,6 @@
 ## Past Meeting Agendas (up to 2022) - stored on Wiki
 #### [Nov,3 2022 Design Meeting Agenda](https://github.com/hackforla/VRMS/wiki/Thursday,-November-3,-2022-Design-Meeting-Agenda)
 
-
-#### [September 19, 2022 Team Meeting Agenda](https://github.com/hackforla/VRMS/wiki/Monday,-September-19,-2022-Meeting-Agenda)
 #### [September 22, 2022 Design Team Meeting Agenda](https://github.com/hackforla/VRMS/wiki/Thursday,-September-22,-2022-Meeting-Agenda)
 #### [September 26, 2022 Design Team Meeting Agenda](https://github.com/hackforla/VRMS/wiki/Monday,-September-26,-2022-Meeting-Agenda)
 #### [October 17, 2022 Team Meeting Agenda](https://github.com/hackforla/VRMS/wiki/Monday,-October-17,-2022-Meeting-Agenda)
