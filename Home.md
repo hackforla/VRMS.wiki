@@ -15,3 +15,4 @@ Volunteer Relationship Management System (VRMS) is a browser-based software tool
 ## [Resources](https://github.com/hackforla/VRMS/wiki/Resources)
 ## [Technology](https://github.com/hackforla/VRMS/wiki/Technology)
 ## [User Guide](https://github.com/hackforla/VRMS/wiki/User-Guide)
+## [How We Run Team Meetings](https://github.com/hackforla/VRMS/wiki/How-We-Run-Team-Meetings)
