@@ -10,6 +10,5 @@
 #### [Nov,3 2022 Design Meeting Agenda](https://github.com/hackforla/VRMS/wiki/Thursday,-November-3,-2022-Design-Meeting-Agenda)
 
 #### [October 17, 2022 Team Meeting Agenda](https://github.com/hackforla/VRMS/wiki/Monday,-October-17,-2022-Meeting-Agenda)
-#### [October 3, 2022 Team Meeting Agenda](https://github.com/hackforla/VRMS/wiki/Monday,-October-3,-2022-Meeting-Agenda)
 #### [October 24, 2022 Team Meeting Agenda](https://github.com/hackforla/VRMS/wiki/Monday,-October-24,-2022-Meeting-Agenda)
 
