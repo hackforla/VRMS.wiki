@@ -22,7 +22,7 @@
 ### Typical Meeting
 - Facilitator goes through the project board and discusses **in progress column** and makes sure everybody has something to do and is assigned to an issue
 
-#### Agenda Template
+#### OLD Agenda Template (see new template in meeting agenda links below)
 ```
 
 ## Before the meeting
