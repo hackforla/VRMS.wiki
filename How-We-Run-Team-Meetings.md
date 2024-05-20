@@ -47,3 +47,7 @@
 
 ```
 ### Important links
+#### [Meeting times can be found at the Hack for LA website](https://www.hackforla.org/projects/vrms)
+
+#### [CURRENT Meeting agendas for the ALL Team meeting](https://github.com/hackforla/VRMS/issues/1280)
+#### [CURRENT Meeting agendas for the PM/Design Sync meeting](https://github.com/hackforla/VRMS/issues/1519)
