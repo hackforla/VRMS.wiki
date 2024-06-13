@@ -1,3 +1,12 @@
+### Team Meeting Times:
+
+All Team
+- Monday 7:00 - 8:00 pm PST
+
+Planning (PMs / Design)
+- Thursdays 4:00 - 5:00 pm PST
+
+
 ### Roles
 - **Facilitator** Responsible for running the agenda and leading the meeting.
     - Any team member can be a facilitator
