@@ -22,30 +22,6 @@
 ### Typical Meeting
 - Facilitator goes through the project board and discusses **in progress column** and makes sure everybody has something to do and is assigned to an issue
 
-#### OLD Agenda Template (see new template in meeting agenda links in "Important Links" section below)
-```
-
-## Before the meeting
-- [ ] Team members should update their issues
-
-## Who was there?
-- 
-
-## Things we plan to discuss
-- [ ] 
-
-## What we actually discussed
-- 
-
-## Additional notes
-- 
-
-## Upcoming Milestones
-
-## Action Items
-- [ ]
-
-```
 ### Important links
 #### [Meeting times can be found at the Hack for LA website](https://www.hackforla.org/projects/vrms)
 
