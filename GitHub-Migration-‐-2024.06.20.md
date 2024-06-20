@@ -11,7 +11,7 @@ This page contains information from non-active VRMS project boards that were clo
 - [Database Schema - out of date](https://drive.google.com/file/d/1sSqbKyEHE9g5zn_rJ6ONUCW2TPVkTYKf/view?usp=sharing)
 - [Dev 0.3](http://18.117.69.247/)
 
-## Google Sheets of old Project boards: 
+## Project boards copied to Google Sheets: 
 - [(inactive) Roadmapping project board Google Sheet](https://docs.google.com/spreadsheets/d/1ljBncyzilOjERACeyzpPZvdef8dRt31O0nolDi6KlYk/edit?usp=sharing)
 - [(inactive) Personas w/ Proposed Features Google Sheet](https://docs.google.com/spreadsheets/d/1wVL-XjSbcraqN7sS_UfW2GFWZ11730MxwvEbbuMUlTM/edit?usp=sharing)
 
