@@ -14,6 +14,7 @@ This page contains information from non-active VRMS project boards that were clo
 ## Project boards copied to Google Sheets: 
 - [(inactive) Roadmapping project board Google Sheet](https://docs.google.com/spreadsheets/d/1ljBncyzilOjERACeyzpPZvdef8dRt31O0nolDi6KlYk/edit?usp=sharing)
 - [(inactive) Personas w/ Proposed Features Google Sheet](https://docs.google.com/spreadsheets/d/1wVL-XjSbcraqN7sS_UfW2GFWZ11730MxwvEbbuMUlTM/edit?usp=sharing)
+- [(Deprecated) VRMS v0.4 Development](https://docs.google.com/spreadsheets/d/1IiK9LRbiLTLQHa4lCnb14W5dHu6iBYuGprwSDP2OZ1E/edit?usp=sharing)
 
 ## (inactive) VRMS Research board
 
