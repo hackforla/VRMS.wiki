@@ -13,6 +13,8 @@ The technologies were selected with a few things in mind: 1) To be beginner frie
 - [React Hooks](https://reactjs.org/docs/hooks-intro.html)
 - [React Context](https://reactjs.org/docs/context.html)
 - [Sass](https://sass-lang.com/)
+- [Vite](https://vite.dev/)
+- [MUI](https://mui.com/)
 
 #### Back End
 
